@@ -1,0 +1,51 @@
+:root { --fs: 16px; --transition: 0.3s ease; }
+
+* {
+  margin: 0; padding: 0; box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+  color: var(--text);
+}
+
+body { 
+  background-color: var(--bg); 
+  transition: background var(--transition);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+#root { display: flex; flex-direction: column; min-height: 100vh; }
+main { flex: 1; }
+
+.glass-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+}
+
+/* TITRE NOIR DASHBOARD */
+.title-black-box {
+  background-color: #ffffff !important;
+  border: 1px solid #dee2e6;
+}
+.title-black-box h2, .title-black-box span { color: #000000 !important; }
+
+/* FOOTER STYLES */
+footer {
+  background: var(--card);
+  border-top: 1px solid var(--border);
+  padding: 20px 0;
+  margin-top: 40px;
+}
+
+.footer-link {
+  color: var(--primary);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.nexus-input {
+  background-color: var(--input-bg) !important;
+  color: var(--text) !important;
+  border: 1px solid var(--border) !important;
+}
